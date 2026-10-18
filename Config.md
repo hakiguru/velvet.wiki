@@ -21,6 +21,9 @@ configVersion = 2
 
 `configVersion` is set by the mod; don't change it.
 
+## Each NPC: `<world>/velvet/npcs/<her id>.json`
+Her survival instinct and the debug switches, see [Survival instinct](Survival-instinct) and [Debug tool](Debug-tool).
+
 ## Client: `config/velvet-client.toml`
 Visual settings of your own game, for example how soft her shading is.
 

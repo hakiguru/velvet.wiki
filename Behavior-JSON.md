@@ -14,15 +14,6 @@ Everything about how an NPC behaves is one JSON document, saved with her. Edit i
     "run_distance": 8,
     "teleport_distance": 24
   },
-  "self_preservation": {
-    "enabled": true,
-    "fight_back": true,
-    "stealth": true,
-    "dig_in": true,
-    "pillar_up": true,
-    "use_items": true,
-    "ask_for_help": true
-  },
   "chat": { "visibility": "private" },
   "brain": {
     "provider": "internal",
@@ -43,12 +34,12 @@ Everything about how an NPC behaves is one JSON document, saved with her. Edit i
 | `follow.stop_distance` | 2–8 | stops this close to you |
 | `follow.run_distance` | 4–24 | runs when further than this |
 | `follow.teleport_distance` | 12–64 | teleports to you when further than this |
-| `self_preservation.*` | true / false | see [Survival instinct](Survival-instinct) |
+| `self_preservation` | — | moved to her own file in 1.5, see [Survival instinct](Survival-instinct) |
 | `chat.visibility` | `private` / `public` | who sees what she says |
 | `brain.provider` | `internal`, `anthropic`, `openai`, `gemini`, `deepseek`, `qwen`, `xai`, `mistral`, `openrouter`, `ollama`, `lmstudio`, `custom` | her brain |
 | `brain.model` | model id | empty: the service's first suggested model |
 | `brain.endpoint` | URL up to `/v1` | only for `ollama`, `lmstudio`, `custom` |
-| `brain.persona` | text, up to 4000 characters | her character for language models (the **Character** tab) |
+| `brain.persona` | text, up to 4000 characters | her character for language models (the **AI → Prompt** tab) |
 | `loot.castes` | `"item id or #tag": "caste"` | her own [castes](Items-and-castes) for some items |
 
 Numbers outside the ranges are clamped. A wrong type (text where a number belongs) is an error, and the editor won't save it.

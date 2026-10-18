@@ -1,42 +1,60 @@
 # Survival instinct
 
-Every half second she looks at everything that could hurt her (also monsters she lost sight of a moment ago) and at herself: health, weapon, armor, food, blocks. Then she picks a **tactic**.
+She looks after herself the way a player would. Every half second she checks what she knows of (monsters she **sees**, not through walls, up to 32 blocks; ones right next to her she hears; a warden she hears from 20 blocks) and herself: health, weapon, armor, shield, food, blocks. Then she picks a **tactic**. Monsters hunt her just like they hunt players.
 
-<p align="center"><img src="images/survival.png" alt="On her pillar" width="640"></p>
+<p align="center"><img src="images/combat.png" alt="Fighting zombies behind her shield" width="640"></p>
+
+## Fight or not
+She works out how the fight would go: **how long they'd need to kill her** (their damage against her health, armor, shield, golden apples, potions and totems) against **how long she needs to kill them** (her best weapon's damage per second). She fights when she clearly wins and keeps fighting while it's still going her way. With a netherite sword and a shield she takes on a few zombies; bare-handed she runs. Never the warden or bosses.
+
+## How she fights
+- Armor on, best weapon in hand, shield in the other hand as soon as something is after her.
+- Strikes only with a fully charged weapon (a sword about every 0.6 s), and jumps for **critical hits** when there's room above.
+- Between hits she stays just out of reach and circles.
+- **Shield** up when a monster is about to strike, a skeleton draws at her or an arrow comes; down for her own hit.
+- Goes in right after a monster has struck or shot (it's reloading), or while it's busy with someone else.
+- **Bow** (with arrows) for far, flying or unreachable monsters.
+- **Creepers**: only with a good weapon; hit, step back, and away when it hisses.
 
 ## Tactics
 
 | Tactic | When | What she does |
 |---|---|---|
-| 🤫 **Sneak** | in the deep dark, near sculk, with a warden around that hasn't noticed her | Sneaks like a player: **no vibrations**, smaller hitbox (1.5 blocks), much slower. Creeps away from the warden. |
-| 🏃 **Flee** | something is after her and she can't win | Looks at places all around her and runs to the safest one: furthest from every threat, without passing them, out of their sight, near you. Keeps going for as long as they hunt her. |
-| ⚔️ **Fight** | she's armed and stronger than what's near | Goes for the most dangerous monster, raises her shield against archers. Never creepers, never the warden or bosses. |
-| 🧱 **Pillar** | cornered by monsters that can't climb or shoot, with 3 blocks in her inventory | Builds a pillar three blocks up under herself and waits there. |
-| ⛏️ **Dig in** | weak, unarmed or cornered | Digs two blocks down into soft ground (dirt, sand, gravel…), covers the hole and waits. Leaves when it's safe and she has healed, or when you come close. **The ground is put back exactly as it was.** |
+| 🤫 **Sneak** | she sees a warden that hasn't noticed her, sculk right by her, or the darkness of a shrieker | Sneaks like a player: **no vibrations**, lower, about a sneaking player's speed. Creeps away from the warden. Just being in the deep dark isn't enough. |
+| ⚔️ **Fight** | she'd win | See above. |
+| 🏃 **Flee** | something is after her and she'd lose | Runs to the safest place around: far from every threat, without passing them, out of their sight, near you, not into a dead end. Much further from a warden. |
+| 🧱 **Shelter** | cornered, with 6+ blocks | Walls herself in: around her feet and head, the side they come from first, and a roof against arrows. Takes it down when it's safe (only a door if she has no tool for those blocks). |
+| 🗼 **Pillar** | cornered by monsters that can't climb or shoot | A pillar three blocks up, waits on top. |
+| ⛏️ **Dig in** | weak, unarmed or cornered, soft ground | Digs two blocks down, covers the hole, waits. **The ground is put back as it was.** |
 | 💧 **Put out fire** | burning, nothing around | Runs to the nearest water. |
 
+## When it's quiet
+- **Eats** like a player (it takes a moment, with the food in her hand) when she's hungry or hurt: a full stomach heals her quickly.
+- Puts on better armor from her inventory.
+- **Mines ores** she sees, if she has a tool that fits (a stone pickaxe for iron, iron for diamonds).
+- **Gathers blocks** (dirt, stone…) to build with when she has fewer than 16.
+- Places a **torch** where it's dark, if she has torches.
+- Following you she **gets herself unstuck**: a block under her feet to climb up to you, or digging through dirt or stone in the way; teleporting is the last resort.
+
 ## What she uses
-- the best weapon, armor and shield from her inventory;
-- a **totem** in her off hand when she's nearly dead;
-- **golden apples** and potions of healing, regeneration, fire resistance, strength and swiftness;
-- an **ender pearl** thrown away from the threat as a last resort.
+Best weapon, armor and shield; a **totem** in her off hand when nearly dead; **golden apples** and potions of healing, regeneration, fire resistance, strength and swiftness; an **ender pearl** as a last resort while running or fighting.
 
 ## Calling for help
-When she has nothing to defend herself with (or is badly hurt) she writes in chat, with her coordinates. Also when she's starving and has no food, and when she has dug in. Who sees it: see *Chat* in [AI and chat](AI-and-chat).
+When she has nothing to defend herself with (or is badly hurt) she writes in chat with her coordinates; also when she's starving without food, and when she has hidden.
 
 ## Settings
-In the [NPC editor](NPC-editor), tab **AI → Internal**, or in the `self_preservation` block of her [Behavior JSON](Behavior-JSON):
+The survival instinct is **always on** and isn't in the editor. Each NPC has her own file: `<world>/velvet/npcs/<her id>.json`, written the first time she's loaded:
 
-| Switch | Off means |
-|---|---|
-| Survival instinct | only plain running away |
-| Fights back | never fights |
-| Sneaks | never sneaks |
-| Digs in | never digs |
-| Pillars up | never builds |
-| Uses items | doesn't touch her potions, apples, totems, pearls |
-| Calls for help | stays quiet |
+```json
+{
+  "self_preservation": {
+    "enabled": true, "fight_back": true, "use_shield": true, "stealth": true,
+    "shelter": true, "pillar_up": true, "dig_in": true, "gather_blocks": true,
+    "mine_ores": true, "use_items": true, "ask_for_help": true
+  },
+  "debug": { "ai": true, "damage_from_players": true, "invulnerable": false },
+  "character": {}
+}
+```
 
-*Runs from monsters* (Behavior) switches fleeing itself off.
-
-Digging respects the `mobGriefing` game rule.
+Edit it by hand (it's read whenever she's loaded) or with the [debug tool](Debug-tool). Digging, building and mining respect the `mobGriefing` game rule.

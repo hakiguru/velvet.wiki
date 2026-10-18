@@ -6,14 +6,17 @@ Right click with the **NPC editor wand**:
 
 Sneak + right click on an NPC copies her custom model code, as before.
 
-On the left there's a tab for **each of your NPCs** with her face and name; click one to switch. NPCs far away are listed too (hover for where they are) but can be edited only while their chunk is loaded. With many NPCs the tabs scroll like the creative inventory.
+On the left there's a tab for **each of your NPCs** with her face and name; click one to switch (the editor stays where it is). NPCs far away are listed too (hover for where they are) but can be edited only while their chunk is loaded. With many NPCs the list scrolls smoothly (wheel or scroll bar). **New NPC** at the bottom makes a blank one next to you (a spawn egg in survival).
 
 Nothing changes until **Save** (Ctrl+S). The editor's model shows your changes meanwhile.
 
 ## Character
 - **Name**: shown above her head.
-- **Character (for AI)**: who she is, how she talks, what she likes. Language models get this as her personality.
-- Her type, owner, position, home, health, food and brain.
+- **Behaviour**: wanders when idle, picks up items, eats by herself, runs from monsters; who hears her in chat; follow distances.
+- Her preset, owner, position, home, health, food and brain.
+
+## Preset
+The model she wears, see [Presets](Presets).
 
 ## Model
 <p align="center"><img src="images/editor-model.png" alt="Model tab" width="720"></p>
@@ -26,7 +29,7 @@ A small Blockbench:
 | **View** | Click a bone to pick it. Drag: turn. Right drag: move. Wheel: zoom. |
 | **Handles** | Drag the red, green and blue handles to move, turn or scale the picked bone along X, Y, Z. |
 | **Toolbar** | Tools: move (G), rotate (R), scale (S) · undo (Ctrl+Z), redo (Ctrl+Y) · copy (Ctrl+C), paste (Ctrl+V), mirror to the other side · views front, side, back, top · turntable · reset view |
-| **Poses** | Right of the view: standing, walk, run, sit, lie, wave, dance and every scene stage. Pause freezes the animation. |
+| **Poses** | Right of the view: every animation of her preset (walk, run, sneak, sit, scene stages…). Pause freezes the animation. |
 | **Shape** | Exact numbers: scale 0.25–2.5, shift ±8 px, turn ±180°. Reset bone (Delete) / reset all. |
 | **Colour** | Tints the bone and everything on it: swatches or `#RRGGBB`. *Hidden* (H) hides it. |
 | **Skin** | Her texture, see below. |
@@ -43,7 +46,10 @@ Changes go on top of her animations, so a bigger head stays bigger in every pose
 PNG, square, up to 4096×4096 and 6 MB.
 
 ## AI
-Her behaviour, survival instinct, chat and brain. See [Survival instinct](Survival-instinct) and [AI and chat](AI-and-chat).
+Two parts: **Brain** (the built-in one or a language model, each with its icon) and **Prompt** (who she is, for the language models). See [AI and chat](AI-and-chat). Her survival instinct is always on and isn't here: see [Survival instinct](Survival-instinct).
+
+## Debug tabs
+Only with the [debug tool](Debug-tool) in creative: instinct, character, levels, flags.
 
 ## JSON
 Everything about her behaviour as text, including settings the forms don't show. See [Behavior JSON](Behavior-JSON). If what you typed isn't valid, the editor shows the error and stays on the tab.

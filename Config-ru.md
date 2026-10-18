@@ -21,6 +21,9 @@ configVersion = 2
 
 `configVersion` ставит сам мод, не меняй его.
 
+## Каждый NPC: `<мир>/velvet/npcs/<её id>.json`
+Её инстинкт самосохранения и отладочные флаги, см. [Самосохранение](Survival-instinct-ru) и [Отладка](Debug-tool-ru).
+
 ## Клиент: `config/velvet-client.toml`
 Визуальные настройки твоей игры, например мягкость её затенения.
 

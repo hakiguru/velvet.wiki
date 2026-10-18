@@ -7,8 +7,8 @@ Write in chat with her name at the start, like `Elsie, follow me`, or put her na
 - Other players only within 24 blocks, and only when her chat is public.
 
 ### Chat: private or public
-In **AI → Internal** (or `chat.visibility` in JSON):
-- **only to you**: her answers and calls for help are whispers to her owner;
+In the **Character** tab (or `chat.visibility` in JSON):
+- **only to you**: her lines (an ordinary `<Elsie> …` chat line) go to her owner only;
 - **to everyone**: she talks in public chat like a player.
 
 ## Her brain
@@ -22,12 +22,19 @@ Works offline, for free. Understands orders in English and Russian and answers w
 | *follow me, come, за мной, пошли* | follows you |
 | *stay, stop, wait, стой, жди* | stops following |
 | *home, домой* | goes home |
+| *fight, attack, дерись, атакуй* | fights what's after her (not a warden) |
+| *run, flee, беги* | runs away |
+| *hide, спрячься, укройся* | walls herself in |
+| *mine, копай, добывай* | mines the ores she sees |
+| *gather, собери блоки* | gathers blocks to build with |
+| *eat, поешь* | eats something |
+| *gear up, экипируйся* | best weapon, shield and armor on |
 | *how are you, как дела* | tells how she is |
 
 ### Language models
 <p align="center"><img src="images/editor-ai.png" alt="AI tab" width="720"></p>
 
-With a language model she really talks: she knows her character (from the **Character** tab), her health and food, what she carries, where she is and what's threatening her. She can also give herself the same orders as above when **you** ask for it.
+With a language model she really talks: she knows her character (from **AI → Prompt**), her health and food, what she holds and wears, the monsters she knows of (and whether they're after her), how a fight would go, the ores she sees, whether it's dark. When **you** ask for it she gives herself the same orders as above.
 
 | Service | Where to get a key | Note |
 |---|---|---|

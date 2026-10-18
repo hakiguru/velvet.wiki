@@ -14,15 +14,6 @@
     "run_distance": 8,
     "teleport_distance": 24
   },
-  "self_preservation": {
-    "enabled": true,
-    "fight_back": true,
-    "stealth": true,
-    "dig_in": true,
-    "pillar_up": true,
-    "use_items": true,
-    "ask_for_help": true
-  },
   "chat": { "visibility": "private" },
   "brain": {
     "provider": "internal",
@@ -43,12 +34,12 @@
 | `follow.stop_distance` | 2–8 | останавливается на таком расстоянии от тебя |
 | `follow.run_distance` | 4–24 | бежит, если дальше |
 | `follow.teleport_distance` | 12–64 | телепортируется к тебе, если дальше |
-| `self_preservation.*` | true / false | см. [Инстинкт самосохранения](Survival-instinct-ru) |
+| `self_preservation` | — | с 1.5 в её отдельном файле, см. [Самосохранение](Survival-instinct-ru) |
 | `chat.visibility` | `private` / `public` | кто видит её сообщения |
 | `brain.provider` | `internal`, `anthropic`, `openai`, `gemini`, `deepseek`, `qwen`, `xai`, `mistral`, `openrouter`, `ollama`, `lmstudio`, `custom` | её мозг |
 | `brain.model` | id модели | пусто — первая предложенная модель сервиса |
 | `brain.endpoint` | адрес до `/v1` | только для `ollama`, `lmstudio`, `custom` |
-| `brain.persona` | текст, до 4000 символов | её характер для нейросетей (вкладка **Характер**) |
+| `brain.persona` | текст, до 4000 символов | её характер для нейросетей (вкладка **ИИ → Промпт**) |
 | `loot.castes` | `"id предмета или #тег": "каста"` | её собственные [касты](Items-and-castes-ru) для некоторых предметов |
 
 Числа вне диапазона обрезаются до границы. Неверный тип (текст вместо числа) — ошибка, и редактор такое не сохранит.
