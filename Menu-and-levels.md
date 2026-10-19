@@ -18,7 +18,8 @@ Every skill goes from level 0 to 10. The bar fills up, starts over and the level
 | **Affection** | finished scenes, time near her owner | groundwork for relationships |
 | **Lust** | finished scenes | |
 | **Capacity** | finished scenes | inventory slots; later also group scenes and toys |
-| **Agility** | walking | +3% speed per level |
+| **Agility** | walking | +3% speed per level; how fast she carries things out (jumps, building, mining) |
+| **Intelligence** | — | how well she decides: reactions, chat, sensible actions. Shield blocking, dodging creepers in time and getting unstuck come with the levels |
 | **Weapons** | hits she lands on monsters | |
 | Kindness, Aggression, Building, Tools | not yet | come with later features |
 

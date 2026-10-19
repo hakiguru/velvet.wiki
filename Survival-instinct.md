@@ -34,6 +34,7 @@ She works out how the fight would go: **how long they'd need to kill her** (thei
 - **Mines ores** she sees, if she has a tool that fits (a stone pickaxe for iron, iron for diamonds).
 - **Gathers blocks** (dirt, stone…) to build with when she has fewer than 16.
 - Places a **torch** where it's dark, if she has torches.
+- She **swims after you underwater**, straight to you at a swimmer's pace, instead of bobbing or being swept by the current; her air works like a player's (a turtle shell and water breathing help).
 - Following you she **jumps over gaps** of 2–4 blocks, if she dares (see [Character](Character)), and **gets out of lava and water** by herself.
 - Following you she **gets herself unstuck**: a block under her feet to climb up to you, or digging through dirt or stone in the way; teleporting is the last resort.
 

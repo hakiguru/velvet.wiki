@@ -19,5 +19,6 @@
 - [Debug tool](Debug-tool) · [Отладка](Debug-tool-ru)
 - [AI and chat](AI-and-chat) · [ИИ и чат](AI-and-chat-ru)
 - [Behavior JSON](Behavior-JSON) · [Behavior JSON](Behavior-JSON-ru)
+- [Size potions](Potions) · [Зелья размера](Potions-ru)
 - [Config](Config) · [Конфиг](Config-ru)
 - [FAQ](FAQ) · [Вопросы](FAQ-ru)
