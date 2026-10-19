@@ -10,6 +10,8 @@
 - [Menu and levels](Menu-and-levels) · [Меню и уровни](Menu-and-levels-ru)
 - [Items and castes](Items-and-castes) · [Предметы и касты](Items-and-castes-ru)
 - [Presets](Presets) · [Пресеты](Presets-ru)
+- [Scenes](Scenes) · [Сцены](Scenes-ru)
+- [Character](Character) · [Характер](Character-ru)
 - [Survival instinct](Survival-instinct) · [Самосохранение](Survival-instinct-ru)
 
 **Tools · Инструменты**

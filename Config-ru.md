@@ -1,6 +1,19 @@
 # Конфиг
 
-## Сервер и игра: `config/velvet-common.toml`
+Всё лежит в папке мода, `config/velvet/` (файлы старых версий переносятся туда сами):
+
+```
+config/velvet/
+  common.toml                     настройки сервера и игры
+  client.toml                     настройки твоей игры
+  npcs/<её id>.json               инстинкт, флаги, уровни и характер каждой NPC
+  npcs/personalities/<её id>.json   её характер и что она чувствует
+  presets/<id>/                   свои пресеты
+  scene_fits.json                 подгонки сцен из редактора
+  windows.json                    размеры окон редактора
+```
+
+## Сервер и игра: `config/velvet/common.toml`
 
 ```toml
 configVersion = 2
@@ -21,10 +34,13 @@ configVersion = 2
 
 `configVersion` ставит сам мод, не меняй его.
 
-## Каждый NPC: `<мир>/velvet/npcs/<её id>.json`
-Её инстинкт самосохранения и отладочные флаги, см. [Самосохранение](Survival-instinct-ru) и [Отладка](Debug-tool-ru).
+## Каждый NPC: `config/velvet/npcs/<её id>.json`
+Её инстинкт самосохранения, отладочные флаги, уровни и характер, см. [Самосохранение](Survival-instinct-ru) и [Отладка](Debug-tool-ru). У характера и эмоций есть и свой файл, см. [Характер](Character-ru).
 
-## Клиент: `config/velvet-client.toml`
+## Подгонки сцен: `config/velvet/scene_fits.json`
+Как сцены подогнаны под каждый пресет (сделано в редакторе), см. [Сцены](Scenes-ru#подгонка-сцен-под-пресет).
+
+## Клиент: `config/velvet/client.toml`
 Визуальные настройки твоей игры, например мягкость её затенения.
 
 ## Клавиши

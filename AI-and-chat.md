@@ -1,14 +1,14 @@
 # AI and chat
 
 ## Talking to her
-Write in chat with her name at the start, like `Elsie, follow me`, or put her name with an at sign anywhere in the message, like `come here @Elsie`.
+Write in chat with her name at the start, like `Jenny, follow me`, or put her name with an at sign anywhere in the message, like `come here @Jenny`. With a language model and **Hears all chat** on (the default), she answers everything her owner writes, without her name; with several such NPCs, the nearest one answers.
 
 - Her **owner** reaches her anywhere in the same world.
 - Other players only within 24 blocks, and only when her chat is public.
 
 ### Chat: private or public
 In the **Character** tab (or `chat.visibility` in JSON):
-- **only to you**: her lines (an ordinary `<Elsie> …` chat line) go to her owner only;
+- **only to you**: her lines (an ordinary `<Jenny> …` chat line) go to her owner only;
 - **to everyone**: she talks in public chat like a player.
 
 ## Her brain
@@ -67,6 +67,14 @@ Answers take a few seconds. If something goes wrong (wrong key, no credit, a mod
 LM Studio: start its local server (Developer tab), load a model, then the same in the editor with `http://localhost:1234/v1`.
 
 > On a server "localhost" is the **server's** computer. By default only operators (and the singleplayer host) may use local and custom addresses, see [Config](Config).
+
+## Talk
+The **Talk** page of the AI tab:
+- **Can speak**: off, she says nothing at all, in chat or in voice chat, and the language model knows she's mute (it still decides what she does).
+- **Chattiness**: only answers · quiet · as she is · talks about everything (and says she's hungry early).
+- What she may say by herself: **hunger**, **pain**, **calls for help** (with her coordinates), **her joys**, **your joys** (advancements), **greets** you, **comments** on deaths, advancements and who comes and goes.
+- For language models: **Hears all chat**, **Decides herself** (picks what to do when nothing's going on), **Vision** (a model that sees images gets what she sees, rendered from her eyes by her owner's game).
+- [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat): **Hears voice chat** (players talking near her, turned into text) and **Speaks aloud** (her answers as speech). Both use her owner's OpenAI (or compatible) key.
 
 ## Privacy and costs
 - Keys are kept per player in the world save (`data/velvet_ai_keys.dat`) and are only used by the server. A girl talks through **her owner's** key.

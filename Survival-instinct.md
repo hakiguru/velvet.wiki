@@ -14,7 +14,7 @@ She works out how the fight would go: **how long they'd need to kill her** (thei
 - **Shield** up when a monster is about to strike, a skeleton draws at her or an arrow comes; down for her own hit.
 - Goes in right after a monster has struck or shot (it's reloading), or while it's busy with someone else.
 - **Bow** (with arrows) for far, flying or unreachable monsters.
-- **Creepers**: only with a good weapon; hit, step back, and away when it hisses.
+- **Creepers**: alone with one (and healthy, with a weapon or a shield) she runs in, hits and steps back; when it hisses close by she blocks the blast with her shield, or runs if she has none.
 
 ## Tactics
 
@@ -34,16 +34,20 @@ She works out how the fight would go: **how long they'd need to kill her** (thei
 - **Mines ores** she sees, if she has a tool that fits (a stone pickaxe for iron, iron for diamonds).
 - **Gathers blocks** (dirt, stone…) to build with when she has fewer than 16.
 - Places a **torch** where it's dark, if she has torches.
+- Following you she **jumps over gaps** of 2–4 blocks, if she dares (see [Character](Character)), and **gets out of lava and water** by herself.
 - Following you she **gets herself unstuck**: a block under her feet to climb up to you, or digging through dirt or stone in the way; teleporting is the last resort.
 
 ## What she uses
 Best weapon, armor and shield; a **totem** in her off hand when nearly dead; **golden apples** and potions of healing, regeneration, fire resistance, strength and swiftness; an **ender pearl** as a last resort while running or fighting.
 
+## Hunger
+She can starve to death only on **Hard**. On Easy hunger stops at 5 hearts, on Normal at half a heart; on Peaceful she doesn't get hungry at all.
+
 ## Calling for help
 When she has nothing to defend herself with (or is badly hurt) she writes in chat with her coordinates; also when she's starving without food, and when she has hidden.
 
 ## Settings
-The survival instinct is **always on** and isn't in the editor. Each NPC has her own file: `<world>/velvet/npcs/<her id>.json`, written the first time she's loaded:
+The survival instinct is **always on** and isn't in the editor. Each NPC has her own file: `config/velvet/npcs/<her id>.json`, written whenever she's saved:
 
 ```json
 {
@@ -52,9 +56,8 @@ The survival instinct is **always on** and isn't in the editor. Each NPC has her
     "shelter": true, "pillar_up": true, "dig_in": true, "gather_blocks": true,
     "mine_ores": true, "use_items": true, "ask_for_help": true
   },
-  "debug": { "ai": true, "damage_from_players": true, "invulnerable": false },
-  "character": {}
+  "debug": { "ai": true, "damage_from_players": true, "invulnerable": false }
 }
 ```
 
-Edit it by hand (it's read whenever she's loaded) or with the [debug tool](Debug-tool). Digging, building and mining respect the `mobGriefing` game rule.
+Her levels and character are in the same file, see [Debug tool](Debug-tool). Edit it by hand while the world is closed (it's read whenever she's loaded) or with the [debug tool](Debug-tool). Digging, building and mining respect the `mobGriefing` game rule.

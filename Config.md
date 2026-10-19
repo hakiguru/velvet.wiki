@@ -1,6 +1,19 @@
 # Config
 
-## Server and game: `config/velvet-common.toml`
+Everything is in the mod's own folder, `config/velvet/` (files from older versions are moved there):
+
+```
+config/velvet/
+  common.toml                     server and game settings
+  client.toml                     your own game's settings
+  npcs/<her id>.json              each NPC's instinct, flags, levels and character
+  npcs/personalities/<her id>.json  her character and how she feels
+  presets/<id>/                   custom presets
+  scene_fits.json                 scene fits made in the editor
+  windows.json                    editor window sizes
+```
+
+## Server and game: `config/velvet/common.toml`
 
 ```toml
 configVersion = 2
@@ -21,10 +34,13 @@ configVersion = 2
 
 `configVersion` is set by the mod; don't change it.
 
-## Each NPC: `<world>/velvet/npcs/<her id>.json`
-Her survival instinct and the debug switches, see [Survival instinct](Survival-instinct) and [Debug tool](Debug-tool).
+## Each NPC: `config/velvet/npcs/<her id>.json`
+Her survival instinct, the debug switches, her levels and character, see [Survival instinct](Survival-instinct) and [Debug tool](Debug-tool). Her character and emotions also have their own file, see [Character](Character).
 
-## Client: `config/velvet-client.toml`
+## Scene fits: `config/velvet/scene_fits.json`
+How scenes are fitted to each preset, made in the editor, see [Scenes](Scenes#fitting-scenes-to-a-preset).
+
+## Client: `config/velvet/client.toml`
 Visual settings of your own game, for example how soft her shading is.
 
 ## Keys

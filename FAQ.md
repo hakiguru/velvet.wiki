@@ -13,7 +13,7 @@ On purpose: so she doesn't walk off while you're busy. In danger she leaves and 
 Only NPCs in loaded chunks can be edited. Go closer, or load the chunk.
 
 **She doesn't answer in chat.**
-- Start the message with her name: `Elsie, hi`.
+- Start the message with her name: `Jenny, hi`.
 - Is the brain set and saved? Look for the ● in **AI**.
 - Is your key saved (✓) and does the account have credit?
 - With a local model: is Ollama or LM Studio running, and is the address right? On a server it has to run on the server's computer.
